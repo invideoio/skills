@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.invideo.mcp/mcp",
+  "title": "invideo",
+  "description": "Make and edit videos on a real timeline: generate media, cut, caption, color and export.",
+  "websiteUrl": "https://invideo.io/mcp",
+  "repository": {
+    "url": "https://github.com/invideoio/skills",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://invideo.io/icons/manifest-icons/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.invideo.io/mcp"
+    }
+  ]
+}
