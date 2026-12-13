@@ -5,13 +5,13 @@ description: "Generate images, video, voice-over, music, sound effects and 3D fo
 
 # Generation in invideo
 
-Read `/invideo` first. Generate what the person's files and stock can't give (`/invideo-media`).
+Read `/invideo` first, or `/invideo-cli` in a terminal with no invideo tools connected; each has the call for every step. Generate what the person's files and stock can't give (`/invideo-media`).
 
 ## How to generate
 
-- Pick the model from the live list (`invideo gen models` / `find_models`); it changes as models ship.
-- Price it with `invideo gen run … --dry-run` / `dry_run`, say the cost, then run it with `--max-credits` / `max_credits`. Make one sample, review it, then make the rest.
-- With narration, generate the voice first, read its length (`invideo media metadata` / `media`), then generate picture to fit.
+- Pick the model from the live list; it changes as models ship.
+- Price it with a dry run, say the cost, then run it capped at that price ([the cost rule](../invideo/references/cost-rule.md)). Make one sample, review it, then make the rest.
+- With narration, generate the voice first, read its length, then generate picture to fit.
 - At most three tries per asset, changing something each time; then stop and tell the person. Redo only what failed.
 
 ## What to read

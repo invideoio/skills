@@ -14,11 +14,11 @@ Many hands, one video. The person directs, and every agent serves their video, n
 
 ## Craft
 
-**Names.** Register a short, plain name that says your role, like `music`, `color` or `captions` (`invideo agent register` / `register`), and pass it on every call (`--as`, or `INVIDEO_AS` set once for the CLI / `as`). Your edits then read as yours.
+**Names.** `register` a short, plain name that says your role, like `music`, `color` or `captions`, and pass it as `as` on every call. Your edits then read as yours.
 
-**Messages.** Send them with `invideo agent message` / `message`. Write for the person, who reads along. Plain words, no shorthand between agents. An update says what changed, what you tried and dropped, and the one thing you need decided. Report progress, not every snag, and bring a fix with every problem. Write warmer than feels needed; text reads colder than speech.
+**Messages.** Send them to the agent they are for. Write for the person, who reads along. Plain words, no shorthand between agents. An update says what changed, what you tried and dropped, and the one thing you need decided. Report progress, not every snag, and bring a fix with every problem. Write warmer than feels needed; text reads colder than speech.
 
-**Inbox.** Check it (`invideo agent inbox` / `inbox`) before a pass and before you say done. Answer what is meant for you, even if only "seen, on it". A message counts once someone confirms it.
+**Inbox.** Check it before a pass and before you say done. Answer what is meant for you, even if only "seen, on it". A message counts once someone confirms it.
 
 **Pointing.** Point at the clip or the moment instead of describing it. A few words beside the cursor: "New hook here", "Music lifts". Point when you want the person to look.
 

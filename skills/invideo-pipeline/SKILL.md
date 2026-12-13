@@ -5,7 +5,7 @@ description: "Use for scale and automation: a CSV to many videos, `--json`, idem
 
 # Many videos at once
 
-Read `/invideo` first.
+Read `/invideo` first, or `/invideo-cli` in a terminal with no invideo tools connected; each has the call for every step.
 
 ## Start from a brief
 
@@ -31,6 +31,8 @@ At scale you stop editing videos and start editing the system that makes them. E
 - **Names.** Name files from the data: who or what, format, version. Give each row a stable key, so a rerun skips finished rows and nobody gets two videos.
 
 ## Scripted runs
+
+For a CI job, or a shell with no invideo tools connected. With the tools connected, run the batch through them: give each paid call its own idempotency key and follow long jobs with `status`.
 
 Worked scripts with the exact commands: https://docs.invideo.io/how-to/ci-and-servers and https://docs.invideo.io/how-to/developers/csv-to-videos (markdown: add `.md`).
 

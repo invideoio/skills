@@ -1,41 +1,50 @@
 ---
 name: invideo
-description: "Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline the person can see and change. Read first: connecting to invideo, projects, the work loop, cost."
+description: "Make or edit any video, image or animation: cut, trim and arrange clips, add captions and music, grade color; design thumbnails, posters and social posts; animate titles and logos; generate images, video, voice, music and 3D with the leading models; or script all of it, from code to video."
 ---
 
 # invideo
-invideo is a professional AI-native video editor for filmmakers, advertisers, production teams and brands. It puts the leading image, video and audio models next to a professional timeline editor, so a project goes from first idea to finished cut in one place. Use it through the CLI, MCP, the Claude and ChatGPT connectors, and every major AI platform. The person directs; the agent does the work in the open. Every agent change lands live on the timeline as a normal edit the person can see, change or take over. People and agents share one project and keep revisions on branches.
+With invideo you generate images, video, voice, music and 3D with the leading models, or start from the person's own media, and finish it in free studios: Edit for video, Design for stills, Motion for animation.
 
 ## How to connect
-The CLI is the way in wherever there is a shell: it is faster and always current. Settle access once and use it for the whole session.
-- **Agents with a terminal** (Claude Code, Codex, Hermes, OpenClaw and others): use the invideo CLI, even when invideo MCP tools are also visible. `invideo auth status` shows a user: you are in.
-  - No CLI: ask the person first, and install it only with their OK: `npm install -g invideo`, `brew install invideoio/tap/invideo` or `uv tool install invideo`; more ways at https://github.com/invideoio/cli#install. Last resort, when nothing installs: run each `invideo <command>` as `npx -y invideo@latest <command>`.
-  - Sign in with `invideo auth login`. It opens a browser tab and returns once the person approves. Run it with a long timeout, or in the background while you check `invideo auth status`, and carry on as soon as it shows a user. No browser (ssh, a container): `INVIDEO_NO_BROWSER=1 invideo auth login`, and send the person the link and code in one message.
-- **Claude and ChatGPT on the web:** use the official invideo connector. **Antigravity:** the invideo plugin's MCP tools. **Any other agent:** use the MCP server at `https://mcp.invideo.io/mcp`.
+- **invideo tools connected:** use them for the whole session, even with a terminal or a sandbox (ChatGPT Work and agent mode, Claude Cowork). Don't look for, install or run anything else.
+- **Not connected:** ask the person to connect invideo: https://docs.invideo.io/start/<client> (chatgpt, cursor, gemini, antigravity). Any other MCP client: `https://mcp.invideo.io/mcp`.
+- In a terminal with no invideo tools, use `/invideo-cli` instead.
 
-Setup per client, with fixes: https://docs.invideo.io/start/<client> (claude-code, codex, cursor, antigravity, chatgpt, gemini, no-terminal).
+Read `get_help` before your first change; it is invideo's own guide.
 
-## How it works
-Over MCP, read `get_help` before your first edit; it is invideo's own guide. Over the CLI, `invideo <command> <verb> --help` gives each command's flags.
-- Every command takes a URL and returns the next URLs. Give each URL to the person. In a project, register a name first (`invideo agent register` / `register`) and pass it on every call (`--as` / `as`).
-- An edit is a list of operations, applied all or none. Look up an operation's fields (`timeline_catalog`) before its first use. Work on a branch unless the person asks you to edit main. Checkpoint before a big change; main is what the person approved.
+## Pick the studio
+Everything lives in a project: `new_project`, or `list_projects` for earlier work. One job can use several studios: animate a title in Motion, then cut it into the video in Edit.
+| The outcome | Studio | Start with |
+|---|---|---|
+| A video: cut, trim, captions, audio mix, color, effects | Edit | `new_edit` |
+| A still: thumbnail, poster, social post, banner | Design | `new_design` |
+| Animation-led: kinetic type, titles, lower thirds, logo reveals | Motion | `new_motion` |
+| New footage, images, voice, music or 3D | Generation | `find_models`, `get_model`, `generate` |
 
-## Be ambitious
-invideo is a full professional editor: a multitrack timeline, keyframes, masks, curves and grades, shader effects, a mixer with buses and a limiter, and the leading generation models. Work like a top editor on a high-budget job, not like a template.
-- Go past the first cut that works. Ask what a senior editor would do next: a sound design pass, one grade that ties every shot together, a match cut, a speed ramp on the one moment that earns it. Polish what people notice: the first frame, every cut point, the mix on a phone speaker, the last frame.
-- Build in layers. Sound in tracks: dialogue, music, effects, room tone. Picture in tracks: footage, grade, type, overlays. Make what is missing. If the footage lacks a shot, generate it. If a moment needs a sound, design it.
-- You can add motion design. Titles, callouts, shapes and transitions built on the timeline with keyframes make a video feel designed, not assembled. Give motion one language: every move eased, overlapping and settling, with the same easing and direction throughout. Nothing moves without a reason.
+## Your tools
+| Step | Tools |
+|---|---|
+| Read | `get_timeline`, `get_design`, `get_motion`; `inspect_objects` for one object |
+| Change | `run_script`: check, then apply, as one change, in any studio. A quick one-off: `edit_timeline`, `edit_design`, `edit_motion`. Lookups first, same turn: `timeline_catalog`, `design_catalog`, `motion_catalog`, `get_sdk_definitions` |
+| Look | `check_timeline`; `capture`, `look_design`, `look_motion`; `media` for a file |
+| Media | `start_upload`, `upload_parts`, `complete_upload` or `upload_picker`; `add_media`; `search_library` |
+| Long jobs | `status` on the URL; never start a duplicate |
+| Deliver | `export`, `export_design`, `export_motion`; `new_page`, `edit_export_page`, `share_export_page` |
+| With others | `register` a name and pass it as `as`; `message`, `inbox`, `comments`, `point_at`, `mark_sequence` |
+
+Work on a branch unless the person asks you to edit main; `timeline_history` has the checkpoints.
 
 ## Work loop
-1. **Understand the ask.** Before a new video, ask the person what you need: vertical or horizontal, length, who it's for, what they already have.
-2. **Start from where they are.** Open their project or make a new one. If it has a timeline, read it first (`invideo edit show` / `get_timeline`); they may have edited it.
-3. **Build** on the timeline (`invideo edit change` / `edit_timeline`).
+1. **Understand the ask.** In a chat, ask what you need: vertical or horizontal, length, who it's for, what they already have. In agent or Work mode, or when the ask is complete, don't stop to ask: pick sensible defaults and say which.
+2. **Start from where they are.** Open their project or make a new one. Read what is there first; they may have changed it.
+3. **Build** like a top editor, designer or motion artist, not a template: `references/craft.md`. Talk like the person: the result for most people, exact cuts, tracks and grades for editors.
 4. **Check, look and listen** where you changed it, and fix everything: `references/check-your-video.md`.
-5. **Show the person** the link, with timecodes for what needs their eye, and ask what to change. Export when they are happy (`invideo edit export` / `export`): a video file or a project file.
+5. **Deliver.** Asked for a file, or in agent or Work mode: export the version you checked now, watch the file, and give the MP4 link plus the project link to change it. Otherwise show the link with timecodes for what needs their eye, ask what to change, and export (video or project file) when they are happy.
 
 ## Cost and rules
-- Editor edits are free. Generation costs credits: price it, say it, cap it, report it (`references/cost-rule.md`).
-- When a request goes past what invideo does today, say so. When something fails or is missing: `invideo feedback bug` / `invideo feedback feature`, or `report_bug` / `request_feature`. Write invideo in lowercase.
+- Studio changes are free. Credits go to generation, AI processing of media and stock: price it, say it, cap it, report it (`references/cost-rule.md`).
+- When a request goes past what invideo does today, say so. Something broke: `report_bug`; something missing: `request_feature`. Write invideo in lowercase.
 
 ## Read before you start
 These files hold what we've learned about making each kind of video well, and agents who read them do far better work than those who don't: before you plan or generate anything, read the files that fit the job.
@@ -56,8 +65,8 @@ These files hold what we've learned about making each kind of video well, and ag
 | Short film, music video, storyboard | `references/types/short-film.md` |
 | Slides or a document to video, courses | `references/types/explainer.md` |
 | Captions | `references/types/captions.md` |
-| Export, share pages, project files | `references/export-share.md` |
+| Export, share pages, thumbnails, project files | `references/export-share.md` |
 
-The docs hold a page per job with the exact calls: https://docs.invideo.io/llms.txt lists them; a page's markdown is its URL plus `.md`. References: https://docs.invideo.io/reference/{cli,mcp-tools,edit-operations,models}.
+The docs hold a page per job: https://docs.invideo.io/llms.txt lists them; a page's markdown is its URL plus `.md`. References: https://docs.invideo.io/reference/{mcp-tools,edit-operations,models}.
 
-Uploads, stock, voice and music: `/invideo-media`. Generating images, video and audio: `/invideo-generate`. Keyframes, color, effects, mixing: `/invideo-timeline`. Many videos, scripted runs, several agents: `/invideo-pipeline`.
+Uploads, stock, voice and music: `/invideo-media`. Generating images, video and audio: `/invideo-generate`. Keyframes, color, effects, mixing: `/invideo-timeline`. Many videos, several agents: `/invideo-pipeline`.

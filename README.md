@@ -36,7 +36,7 @@ Any agent, skills only:
 npx skills add invideoio/skills
 ```
 
-On first use the agent installs the [invideo CLI](https://github.com/invideoio/cli) with npm (or Homebrew or uv) and opens a browser tab for you to sign in. Agents without a shell, like claude.ai, use the hosted MCP server at `https://mcp.invideo.io/mcp` as a connector.
+Two entry skills, one per way in. Agents with invideo's tools connected (the MCP server at `https://mcp.invideo.io/mcp`, or the connector in ChatGPT, Claude, Cursor, Gemini or Antigravity) read `invideo`. Coding agents in a terminal without those tools read `invideo-cli`: on first use the agent installs the [invideo CLI](https://github.com/invideoio/cli) with npm (or Homebrew or uv) and opens a browser tab for you to sign in. Install both: `invideo-cli` reads its references from `invideo`.
 
 ## Docs
 
@@ -46,7 +46,8 @@ The full docs are at [docs.invideo.io](https://docs.invideo.io): a start page pe
 
 | Skill | For |
 |---|---|
-| `invideo` | Read first: how to connect, the work loop, cost, and every job type, from launch videos and ads to invitations and captions |
+| `invideo` | Read first, with invideo's tools connected: the studios (Edit, Design, Motion) and generation, the work loop, cost, and every job type, from launch videos and ads to invitations and captions |
+| `invideo-cli` | Read first, in a terminal: install, sign-in and the commands for the same studios and work loop |
 | `invideo-media` | Uploads, stock, checking media, voice and music craft |
 | `invideo-generate` | Images, video, voice, music, sound and 3D from AI models |
 | `invideo-timeline` | Frame math, tracks, keyframes, color, effects and the mix |

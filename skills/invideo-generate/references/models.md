@@ -1,10 +1,10 @@
 # Models
 
-`get_model` has each model's inputs, durations and price. These notes cover the rest.
+A model's details have its inputs, durations and price. These notes cover the rest.
 
 ## Picking a model
 
-Search by name or kind (`invideo gen models --query "text to speech"` / `find_models`); "voice over narration" finds nothing. List every model before saying one is missing.
+Search the model list by name or kind ("text to speech"); "voice over narration" finds nothing. List every model before saying one is missing.
 
 Unless the person names a model:
 
@@ -22,7 +22,7 @@ Unless the person names a model:
 
 ## Staging a shot
 
-- Seedance `.extend` continues the clip it is given, so describe a natural continuation rather than a new event. `get_model` has each version's reference counts and durations.
+- Seedance `.extend` continues the clip it is given, so describe a natural continuation rather than a new event. The model's details have each version's reference counts and durations.
 - Keep a video shot to two resolved faces and stage crowds as silhouettes; identities stay distinct.
 - Keep an image to three distinct subjects; split the frame for more.
 - Keep moving text and logos large. For small text, render it on a still and pass it as `first_frame`.

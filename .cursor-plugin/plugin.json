@@ -1,11 +1,11 @@
 {
   "name": "invideo",
   "displayName": "invideo",
-  "version": "0.1.5",
+  "version": "0.2.0",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Connect the agent you already use to invideo's editor. It trims, grades and mixes on your timeline while you watch every change land.",
+  "description": "Generate images, video, voice and music, and build videos, designs and motion graphics with invideo, including code to video.",
   "author": {
     "name": "invideo",
     "email": "support@invideo.io"
@@ -16,11 +16,14 @@
   "logo": "./assets/logo.png",
   "keywords": [
     "invideo",
+    "code-to-video",
     "video",
     "video-editing",
     "generation",
     "timeline",
-    "export"
+    "export",
+    "motion-graphics",
+    "design"
   ],
   "category": "integrations",
   "tags": [

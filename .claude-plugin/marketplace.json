@@ -1,6 +1,6 @@
 {
   "name": "invideo",
-  "description": "The agentic video editor for serious creatives. Skills that connect your agent to invideo's editor.",
+  "description": "invideo skills: generate images, video, voice and music, and build videos, designs and motion graphics, including code to video.",
   "owner": {
     "name": "invideo",
     "email": "support@invideo.io"
@@ -9,8 +9,8 @@
     {
       "name": "invideo",
       "source": "./",
-      "description": "Connect the agent you already use to invideo's editor. It trims, grades and mixes on your timeline while you watch every change land.",
-      "version": "0.1.5"
+      "description": "Generate images, video, voice and music, and build videos, designs and motion graphics with invideo, including code to video.",
+      "version": "0.2.0"
     }
   ]
 }

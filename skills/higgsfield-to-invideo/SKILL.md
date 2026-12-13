@@ -5,7 +5,7 @@ description: "Use when the person has clips from Higgsfield and wants a finished
 
 # Higgsfield clips to invideo
 
-Read `/invideo` first.
+Read `/invideo` first, or `/invideo-cli` in a terminal with no invideo tools connected; each has the call for every step.
 
 1. Upload the clips. Look at each one.
 2. Put them in order on a timeline. Trim each to its best part.

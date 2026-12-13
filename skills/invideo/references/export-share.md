@@ -8,7 +8,7 @@ Know where each file will play, on what screen and speaker, and who gets it next
 
 Delivery is the last edit. Every file will be re-encoded, shrunk to a thumbnail, played on a phone speaker or opened by a stranger. Make choices so the work survives that. The bar for any handoff: the person can use it without asking you a question.
 
-- Export from main, the version the person approved.
+- Export the version the person approved: main, or the version you checked when they asked for the file straight away.
 - Make every version from the project, never from another export.
 - Watch the exported file, not the timeline.
 

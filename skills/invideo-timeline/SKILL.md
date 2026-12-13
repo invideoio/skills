@@ -5,9 +5,9 @@ description: "Use for operations depth on an invideo timeline: frame math, track
 
 # Timeline operations
 
-Read `/invideo` first.
+Read `/invideo` first, or `/invideo-cli` in a terminal with no invideo tools connected; each has the call for every step.
 
-An edit is a list of operations, applied all or none. Look up each op's fields before its first use (`timeline_catalog`), and check a big edit with `dry_run: true` before it lands.
+An edit is a list of operations, applied all or none. Look up each op's fields in the catalog before its first use, and check a big edit before it lands.
 
 ## Frame math
 
@@ -32,7 +32,7 @@ Move one reveal, keep everything else. Every edit touches only what it must; if 
 
 ## What to read
 
-Every `edit_timeline` operation with its fields, and the effect, transition and audio effect names: https://docs.invideo.io/reference/edit-operations (markdown: add `.md`).
+Every timeline operation with its fields, and the effect, transition and audio effect names: https://docs.invideo.io/reference/edit-operations (markdown: add `.md`).
 
 | The need | Read |
 |---|---|

@@ -6,7 +6,7 @@ Know the job: social captions for a muted feed, accessible captions for viewers 
 
 ## What makes it work
 
-A caption is an edit, not a transcript. Build it on the timeline: words and times from the script or a transcript (`invideo media audio.transcript` / `media`; it costs credits), one `add_captions` clip, then edit its slides. Every word read is attention taken from the picture. Good captions feel like watching, not reading.
+A caption is an edit, not a transcript. Build it on the timeline: words and times from the script or a transcript (a transcript costs credits), one `add_captions` clip, then edit its slides. Every word read is attention taken from the picture. Good captions feel like watching, not reading.
 
 - Break on meaning, never on width or word count. Pause on any frame: the text should make sense alone.
 - Check names, numbers, brand terms and every "not" against the audio.

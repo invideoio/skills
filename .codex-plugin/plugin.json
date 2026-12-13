@@ -1,7 +1,7 @@
 {
   "name": "invideo",
-  "version": "0.1.5",
-  "description": "Connect the agent you already use to invideo's editor. It trims, grades and mixes on your timeline while you watch every change land.",
+  "version": "0.2.0",
+  "description": "Generate images, video, voice and music, and build videos, designs and motion graphics with invideo, including code to video.",
   "author": {
     "name": "invideo",
     "email": "support@invideo.io",
@@ -12,16 +12,19 @@
   "license": "Apache-2.0",
   "keywords": [
     "invideo",
+    "code-to-video",
     "video",
     "video-editing",
     "generation",
     "timeline",
-    "export"
+    "export",
+    "motion-graphics",
+    "design"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "invideo",
-    "shortDescription": "The agentic video editor",
+    "shortDescription": "Generate and edit, or code to video",
     "longDescription": "The agentic video editor for serious creatives. Don't waste time on AI you have to babysit. Do what you love while invideo's AI agents handle the rest.\n\nBring your own agents. Connect the agent you already use to invideo's editor. It trims, grades and mixes on your timeline while you watch every change land. Upload footage, describe the edit, review the cut, export.\n\nNo need to become a prompt engineer. You're an editor, not an AI expert. Describe the edit in plain words, and invideo's editing agent does it on a real multitrack timeline you can take over at any frame.\n\nEdit multiple shots in one go. Nobody wants to make the same change on forty clips by hand. Give invideo's editing agent one direction and it applies it to every shot on the timeline, from cutting the pauses to matching the look.\n\nNever repeat yourself. Life's too short to scrub through hours of footage for one take. invideo's editing agent watches every clip and logs it in memory, so you find any moment by describing it.\n\nTimeline editor: picture Premiere Pro with full AI. Multiplayer mode: collaborate in real time with live cursors. Storyboarding and script writing built in. Filmmaking, advertising, microdrama and social media: direct every shot, stay on brand across every format, and spin one idea into dozens of vertical cuts.\n\nPrivate and secure. SOC 2 and GDPR compliant, ISO aligned.",
     "developerName": "invideo",
     "category": "Creativity",

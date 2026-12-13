@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "invideo",
   "displayName": "invideo",
-  "version": "0.1.5",
-  "description": "Connect your agent to invideo's AI-native video editor. It trims, grades and mixes on a real timeline while you watch every change land.",
+  "version": "0.2.0",
+  "description": "Generate images, video, voice and music, and build videos, designs and motion graphics with invideo, including code to video.",
   "logo": "assets/logo-antigravity.png",
   "author": {
     "name": "invideo",
@@ -15,15 +15,18 @@
   "license": "Apache-2.0",
   "keywords": [
     "invideo",
+    "code-to-video",
     "video",
     "video-editing",
     "generation",
     "timeline",
-    "export"
+    "export",
+    "motion-graphics",
+    "design"
   ],
   "mcpServers": "./.antigravity-plugin/mcp_config.json",
   "suggestedPrompts": [
-    "List my invideo projects",
+    "Design a thumbnail and a poster for my launch, and animate the logo, in invideo",
     "Edit the clips in this folder into a 30-second vertical ad in invideo with captions and music",
     "Edit this video in invideo: trim the pauses, grade it golden hour, duck the music"
   ]

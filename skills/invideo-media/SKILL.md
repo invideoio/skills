@@ -5,17 +5,17 @@ description: "Get and check media for an invideo video: the person's uploads, st
 
 # Media in invideo
 
-Read `/invideo` first.
+Read `/invideo` first, or `/invideo-cli` in a terminal with no invideo tools connected; each has the call for every step.
 
 ## Where it comes from, best first
 
-1. **The person's own files:** upload them into the project (`invideo asset upload` / `start_upload`).
-2. **Stock:** search the library (`invideo library search` / `search_library`) and bring a pick in (`invideo asset add` / `add_media`).
+1. **The person's own files:** upload them into the project.
+2. **Stock:** search the library and bring a pick in.
 3. **Generation:** for what neither has: `/invideo-generate`.
 
 ## Before it goes on the timeline
 
-Probe, filmstrip and waveform every file (`invideo media metadata|video.frames|audio.waveform` / `media` with that `op`). Stock comes as a watermarked preview; exports render it clean. Check commercial-use rights for stock and generated media.
+Probe, filmstrip and waveform every file. Stock comes as a watermarked preview; exports render it clean. Check commercial-use rights for stock and generated media.
 
 ## What to read
 

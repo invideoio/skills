@@ -1,7 +1,7 @@
 {
   "name": "invideo",
-  "version": "0.1.5",
-  "description": "Connect the agent you already use to invideo's editor. It trims, grades and mixes on your timeline while you watch every change land.",
+  "version": "0.2.0",
+  "description": "Generate images, video, voice and music, and build videos, designs and motion graphics with invideo, including code to video.",
   "author": {
     "name": "invideo",
     "email": "support@invideo.io"
@@ -11,11 +11,14 @@
   "license": "Apache-2.0",
   "keywords": [
     "invideo",
+    "code-to-video",
     "video",
     "video-editing",
     "generation",
     "timeline",
-    "export"
+    "export",
+    "motion-graphics",
+    "design"
   ],
   "icon": "./assets/logo.png",
   "privacyPolicyUrl": "https://invideo.io/privacy-policy/",

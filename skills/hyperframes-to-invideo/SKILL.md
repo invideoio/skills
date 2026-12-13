@@ -5,7 +5,7 @@ description: "Use when the person has a HyperFrames composition and wants it fin
 
 # HyperFrames to invideo
 
-Read `/invideo` first.
+Read `/invideo` first, or `/invideo-cli` in a terminal with no invideo tools connected; each has the call for every step.
 
 1. Render the composition to MP4 at the size and frame rate of the final video.
 2. Upload it (`/invideo-media`). Look at it.

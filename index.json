@@ -2,12 +2,13 @@
   "skills": [
     {
       "name": "invideo",
-      "description": "Use for any video job: make, edit, trim, stitch, caption or grade clips; ads, launches, product and personal videos, invitations, intros, explainers, films, shorts. Unlike an ffmpeg script, each edit lands on a timeline the person can see and change. Read first: connecting to invideo, projects, the work loop, cost.",
+      "description": "Make or edit any video, image or animation: cut, trim and arrange clips, add captions and music, grade color; design thumbnails, posters and social posts; animate titles and logos; generate images, video, voice, music and 3D with the leading models; or script all of it, from code to video.",
       "files": [
         "SKILL.md",
         "references/ad-platform-specs.md",
         "references/check-your-video.md",
         "references/cost-rule.md",
+        "references/craft.md",
         "references/export-share.md",
         "references/occasion-slideshow.md",
         "references/types/ads.md",
@@ -24,6 +25,13 @@
         "references/types/short-film.md",
         "references/types/shorts.md",
         "references/types/text-animation.md"
+      ]
+    },
+    {
+      "name": "invideo-cli",
+      "description": "Use in a terminal (Claude Code, Codex CLI and other coding agents) when invideo tools are not connected: cut, caption and mix video; design stills; animate titles; generate images, video, voice and music; code to video from scripts.",
+      "files": [
+        "SKILL.md"
       ]
     },
     {
